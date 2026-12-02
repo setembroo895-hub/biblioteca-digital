@@ -1,0 +1,1 @@
+Adicione aqui desktop.png, mobile.png e dark-mode.png depois de executar o projeto.
